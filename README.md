@@ -1,23 +1,24 @@
-
 # Tarik Caykara
 
-**Crypto Operations · Internal Tools & Automation · Crypto Market Data**
+I worked at a centralized crypto exchange, first in IT, then in Risk & Treasury.
+In my own time I build open-source tools for on-chain fund tracing and crypto market data, using AI-assisted development.
 
-My background includes experience in centralized crypto exchange operations, fund flow monitoring, and developing internal tools to support day-to-day workflows.
+Open to crypto operations roles. Based in Tirana, Albania.
 
-I build and iterate on practical software solutions using AI-assisted development workflows. My interests sit at the intersection of crypto markets, technical operations, data processing, and automation.
+## Projects
 
-I'm continuing to develop my knowledge of blockchain infrastructure, decentralized finance (DeFi), SQL, and on-chain analytics.
+- [fund-origin-tracer](https://github.com/tarikcaykara/fund-origin-tracer): trace where crypto funds came from and where they went. Ethereum, Polygon, Arbitrum, TRON.
+- [predicted-funding-aggregator](https://github.com/tarikcaykara/predicted-funding-aggregator): aggregated predicted funding rates for BTC, ETH and SOL across 10 exchange markets, with a live dashboard.
+- [tradedeck](https://github.com/tarikcaykara/tradedeck): local-first multi-exchange trading terminal. Binance first.
+- [flop-watch](https://github.com/tarikcaykara/flop-watch): read-only monitoring for FLOP Network Devnet and Testnet.
 
-## Areas of Focus
+## Currently learning
 
-- Crypto Exchange Operations
-- Internal Tools, Automation & API Integrations
-- Crypto Market Data & Trading Infrastructure
-- Blockchain, DeFi & On-chain Analytics
+On-chain analytics, SQL, DeFi.
 
-## Connect
+## Contact
 
-- **LinkedIn:** [linkedin.com/in/tarikcaykara](https://www.linkedin.com/in/tarikcaykara/)
-- **Website:** [tarik.caykara.com](https://tarik.caykara.com/)
-- **Email:** [tarik@caykara.com](mailto:tarik@caykara.com)
+- Website: [tarik.caykara.com](https://tarik.caykara.com/)
+- LinkedIn: [linkedin.com/in/tarikcaykara](https://www.linkedin.com/in/tarikcaykara/)
+- X: [@tarikcaykara](https://x.com/tarikcaykara)
+- Email: [tarik@caykara.com](mailto:tarik@caykara.com)
